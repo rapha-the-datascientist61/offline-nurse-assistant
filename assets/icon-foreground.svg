@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Transparent background — Android adaptive icon foreground layer.
+       The mark must sit within the safe zone (inner ~660×660 area) so it
+       isn't cropped by the system's circular/squircle masks. -->
+
+  <!-- Medical cross, scaled down so the wordmark below also fits the safe zone -->
+  <g fill="#FFFFFF">
+    <rect x="476" y="296" width="72" height="208" rx="20" ry="20"/>
+    <rect x="408" y="364" width="208" height="72" rx="20" ry="20"/>
+  </g>
+
+  <text x="512" y="660"
+        text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-weight="800"
+        font-size="160"
+        letter-spacing="10"
+        fill="#FFFFFF">ONA</text>
+</svg>

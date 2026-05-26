@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background: teal primary (#0F766E) -->
+  <rect width="1024" height="1024" fill="#0F766E"/>
+
+  <!-- Medical cross, rounded, sitting above the wordmark -->
+  <g fill="#FFFFFF">
+    <rect x="448" y="240" width="128" height="304" rx="32" ry="32"/>
+    <rect x="360" y="328" width="304" height="128" rx="32" ry="32"/>
+  </g>
+
+  <!-- Wordmark: ONA -->
+  <text x="512" y="800"
+        text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-weight="800"
+        font-size="200"
+        letter-spacing="14"
+        fill="#FFFFFF">ONA</text>
+</svg>
