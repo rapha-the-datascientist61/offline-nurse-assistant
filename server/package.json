@@ -1,0 +1,12 @@
+{
+  "name": "offline-nurse-assistant-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "json-server backing the Offline Nurse Assistant sync engine",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
